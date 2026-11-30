@@ -1,4 +1,4 @@
-CREATE DATABASE FreelancingPlatformDB;      -- 27108792 
+CREATE DATABASE FreelancingPlatformDB;      -- Thilothma (27108792) 
 
 USE FreelancingPlatformDB;
 
@@ -60,4 +60,123 @@ SELECT * FROM Freelancer;
 
 SELECT * FROM Client;
 
---27108798
+CREATE TABLE AISkill        -- dilki (27108798)
+(
+    SkillID INT IDENTITY(1,1) PRIMARY KEY,
+    SkillName VARCHAR(100) NOT NULL,
+    Description VARCHAR(255)
+);
+
+INSERT INTO AISkill (SkillName, Description)
+VALUES
+('Machine Learning', 'Developing systems that learn from data'),
+('Deep Learning', 'Using neural networks to solve complex problems'),
+('Natural Language Processing', 'Working with human language and text'),
+('Computer Vision', 'Teaching computers to understand images'),
+('Generative AI', 'Creating new content using artificial intelligence'),
+('Data Analytics', 'Analysing data to find useful information'),
+('Robotics', 'Developing intelligent robotic systems'),
+('Speech Recognition', 'Converting spoken language into text'),
+('Predictive Analytics', 'Predicting future outcomes using data'),
+('Reinforcement Learning', 'Training models using rewards and penalties');
+
+SELECT * FROM AISkill;
+
+CREATE TABLE AIService
+(
+      ServiceID INT IDENTITY(1,1) PRIMARY KEY,
+      ServiceName VARCHAR(100) NOT NULL,
+      Description VARCHAR(255),
+      Price DECIMAL(10,2)
+);
+
+INSERT INTO AIService (ServiceName, Description, Price)
+VALUES
+('AI Chatbot Development', 'Creating intelligent chatbots for businesses', 500.00),
+('Machine Learning Development', 'Building machine learning models', 750.00),
+('Data Analysis', 'Analysing data to find useful insights', 300.00),
+('Computer Vision', 'Developing image recognition systems', 600.00),
+('Natural Language Processing', 'Processing and understanding human language', 550.00),
+('AI Image Generation', 'Creating images using AI models', 400.00),
+('Predictive Analytics', 'Predicting future trends using data', 650.00),
+('Speech Recognition', 'Converting speech into text', 350.00),
+('AI Automation', 'Automating business tasks using AI', 450.00),
+('Recommendation Systems', 'Building personalised recommendation systems', 700.00);
+
+
+
+CREATE TABLE FreelancerSkill
+(
+     FreelancerID INT,
+     SkillID INT,
+     PRIMARY KEY (FreelancerID, SkillID),
+     FOREIGN KEY (FreelancerID) REFERENCES Freelancer(FreelancerID),
+     FOREIGN KEY (SkillID) REFERENCES AISkill(SkillID)
+);
+
+INSERT INTO FreelancerSkill (FreelancerID, SkillID)
+VALUES
+(1, 1),
+(1, 2),
+(2, 3),
+(2, 4),
+(3, 1),
+(3, 5),
+(4, 6),
+(5, 2),
+(6, 7),
+(7, 8);
+
+
+CREATE TABLE FreelancerService
+(
+     FreelancerID INT,
+     ServiceID INT,
+     PRIMARY KEY (FreelancerID, ServiceID),
+     FOREIGN KEY (FreelancerID) REFERENCES Freelancer(FreelancerID),
+     FOREIGN KEY (ServiceID) REFERENCES AIService(ServiceID)
+);
+
+INSERT INTO FreelancerService (FreelancerID, ServiceID)
+VALUES
+(1, 1),
+(1, 2),
+(2, 3),
+(2, 4),
+(3, 5),
+(3, 6),
+(4, 7),
+(5, 8),
+(6, 9),
+(7, 10);
+
+
+     
+CREATE PROCEDURE GetFreelancersBySkill
+          @SkillName VARCHAR(100)
+AS
+BEGIN
+   SELECT
+       F.FreelancerID,
+       F.FirstName,
+       F.LastName,
+       A.SkillName
+   FROM Freelancer F
+   INNER JOIN FreelancerSkill FS
+        ON F.FreelancerID = FS.FreelancerID
+   INNER JOIN AISkill A
+        ON FS.SkillID = A.SkillID
+   WHERE A.SkillName =@SkillName;
+END;
+
+EXEC GetFreelancersBySkill
+     @SkillName = 'Machine Learning';
+
+SELECT * FROM AISkill;
+
+SELECT * FROM AIService;
+
+SELECT * FROM FreelancerSkill;
+
+SELECT * FROM FreelancerService;
+

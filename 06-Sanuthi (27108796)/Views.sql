@@ -1,0 +1,1 @@
+-- Two SQL views for AI Freelancing Platform

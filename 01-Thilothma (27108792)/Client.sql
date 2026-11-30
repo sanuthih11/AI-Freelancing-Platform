@@ -1,4 +1,4 @@
--CREATE DATABASE FreelancingPlatformDB;
+CREATE DATABASE FreelancingPlatformDB;
 
 USE FreelancingPlatformDB;
 

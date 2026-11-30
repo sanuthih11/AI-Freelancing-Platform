@@ -1,0 +1,1 @@
+-- Assignment table and 10 sample records

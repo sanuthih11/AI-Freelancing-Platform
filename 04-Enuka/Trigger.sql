@@ -1,0 +1,1 @@
+-- Trigger for Assignment table

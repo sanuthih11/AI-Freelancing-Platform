@@ -1,4 +1,4 @@
-CREATE DATABASE FreelancingPlatformDB;
+CREATE DATABASE FreelancingPlatformDB;      -- 27108792 
 
 USE FreelancingPlatformDB;
 
@@ -59,3 +59,5 @@ VALUES
 SELECT * FROM Freelancer;
 
 SELECT * FROM Client;
+
+--27108798

@@ -1,4 +1,6 @@
 -- Project table and 10 sample records
+USE FreelancingPlatformDB;
+
 CREATE TABLE Project (
     ProjectID INT PRIMARY KEY,
     ClientID INT NOT NULL,
@@ -26,4 +28,5 @@ VALUES
 (8, 8, 'UI UX Design', 'Design a user-friendly application interface', 900.00, '2027-01-05', 'Open', '2026-11-08'),
 (9, 9, 'Cybersecurity System', 'Develop a basic security monitoring system', 2800.00, '2027-02-10', 'Open', '2026-11-09'),
 (10, 10, 'Cloud Computing Project', 'Build a cloud-based storage application', 2000.00, '2027-01-25', 'Open', '2026-11-10');
- 
+
+SELECT * FROM Project;

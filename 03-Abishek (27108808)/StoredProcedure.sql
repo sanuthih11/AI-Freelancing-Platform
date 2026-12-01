@@ -1,4 +1,6 @@
 -- Stored procedure for Abishek's assigned tasks
+USE FreelancingPlatformDB;
+
 CREATE PROCEDURE GetProjectProposals
     @ProjectID INT
 AS
@@ -19,3 +21,5 @@ BEGIN
         ON PR.FreelancerID = F.FreelancerID
     WHERE P.ProjectID = @ProjectID;
 END;
+
+EXEC GetProjectProposals @ProjectID = 1;

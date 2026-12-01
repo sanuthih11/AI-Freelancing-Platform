@@ -1,4 +1,6 @@
 -- Proposal table and 10 sample record
+USE FreelancingPlatformDB;
+
 CREATE TABLE Proposal (
     ProposalID INT PRIMARY KEY,
     ProjectID INT NOT NULL,
@@ -29,3 +31,5 @@ VALUES
 (8, 8, 8, 850.00, 'I can create modern UI UX designs.', 12, 'Pending', '2026-11-18'),
 (9, 9, 9, 2600.00, 'I have cybersecurity knowledge.', 32, 'Pending', '2026-11-19'),
 (10, 10, 10, 1900.00, 'I can develop cloud applications.', 25, 'Pending', '2026-11-20'); 
+
+SELECT * FROM Proposal;

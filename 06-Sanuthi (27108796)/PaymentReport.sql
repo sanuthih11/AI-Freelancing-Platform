@@ -24,4 +24,4 @@ BEGIN
         ON Assignment.FreelancerID = Freelancer.FreelancerID;
 END;
 
-EXEC GetPaymentReport;
+EXEC GetPaymentReport; 

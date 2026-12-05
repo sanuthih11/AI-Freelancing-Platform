@@ -8,6 +8,9 @@ The AI Projects and Services Freelancing Platform is designed to connect clients
 The system aims to simplify the management of freelance projects by handling important activities such as project posting, proposal submission, freelancer selection, project assignments, payments and reviews. A relational database is used to store and manage these details while maintaining data accuracy and consistency through relationships, constraints and database functionalities. 
 This project focuses on designing and implementing a database-driven web application that supports the main activities of an AI freelancing platform. It includes database design, normalization, SQL implementation and web application development to provide a structured and efficient way of managing freelance projects and services.
 
+ web page link
+https://ai-freelance-hub26.kesug.com/
+ 
 
 
 ## Group Member Contributions

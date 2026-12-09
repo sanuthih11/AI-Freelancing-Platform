@@ -17,14 +17,14 @@ https://ai-freelance-hub26.kesug.com/
 
 The following table outlines the tasks and responsibilities undertaken by each group member during the development of the AI Projects and Services Freelancing Platform.
 
-| Group Member | Contributions and Responsibilities |
-|---|---|
-| **Sanuthi 27108796** | Created the Project Skill table with 10 sample records, two views and one stored procedure (Payment Report). Collaborated with Thilothma in designing the ER diagram. Prepared the introduction, assumptions, future evaluation, data dictionary and normalization. Contributed to SQL development and testing. Helped to compile the project report.GitHub repository management. |
-| **Thilothma 27108792** | Created the Freelancer, Client, and freelancerservice tables with 10 sample records each. Collaborated with Sanuthi in designing the ER diagram. Prepared the relational mapping, listed strengths weaknesses and improvements, database diagram. Contributed to SQL development and testing. Prepared and compiled the project report, GitHub repository management.|
-| **Dilki 27108798** | Created the AISkill, AIService, and FreelancerSkill  tables with 10 sample records each. Developed one stored procedure. Participated in SQL development and testing and contributed to develop the web page for the platform.|
-| **Abhishek 27108808** | Created the Project and Proposal tables with 10 sample records each. Developed one stored procedure. Prepared the PowerPoint presentation slides with Udheeera for the group presentation. Participated in SQL development and testing. |
-| **Enuka 27108805** | Created the Assignment table with 10 sample records, one trigger and one function. Contributed to the SQL implementation and developed the web page for the platform.   Participated in SQL development and testing. |
-| **Udheera 27108804** | Created the Payment and Review tables with 10 sample records each. Developed one trigger and one function. Prepared the PowerPoint presentation slides with Abhishek  for the group presentation. Participated in SQL development and testing. |
+Student Name	Student ID	Contributions and Responsibilities
+Sanuthi	27108796	Created the ProjectSkill table with 10 sample records, two views and one stored procedure (Payment Report). Collaborated with Thilothma in designing the ER diagram. Contributed to the web page for the platform. Prepared the introduction, assumptions, future evaluation, data dictionary and normalization. Contributed to SQL development, testing, report compilation and GitHub repository management.
+Thilothma	27108792	Created the Freelancer, Client and FreelancerService tables with 10 sample records each, developed one stored procedure, Collaborated with Sanuthi in designing the ER diagram. Prepared the relational mapping, database diagram, strengths, weaknesses and suggested improvements. Contributed to the web page for the platform. Contributed to SQL development and testing. Prepared and compiled the project report and managed the GitHub repository.
+Dilki	27108798	Created the AISkill, AIService and FreelancerSkill tables with 10 sample records each. Contributed to the web page for the platform. Contributed to SQL development, testing and web page development for the platform. uploading assigned project files to GitHub.
+Abhishek	27108808	Created the Project and Proposal tables with 10 sample records each. Developed one stored procedure. Contributed to the web page for the platform. Collaborated in preparing the PowerPoint presentation slides. Contributed to SQL development and testing. uploading assigned project files to GitHub.
+Enuka	27108805	Created the Assignment table with 10 sample records. Developed one trigger and one function. Contributed to the web page for the platform and contributed to SQL implementation and testing. Collaborated in preparing the PowerPoint presentation slides. uploading assigned project files to GitHub.
+Udheera	27108804	Created the Payment and Review tables with 10 sample records each. Developed one trigger and one function, Contributed to the web page for the platform. Collaborated in preparing the PowerPoint presentation slides. Contributed to SQL development and testing. uploading assigned project files to GitHub.
+
 
 All group members contributed to the database implementation through their allocated SQL tasks. The completed components were integrated into the overall project to develop the AI Projects and Services Freelancing Platform.
 
